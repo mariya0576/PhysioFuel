@@ -1,0 +1,14 @@
+Bulk|Paneer Paratha with Curd|Approx: 600 kcal, 25g protein, 60g carbs, 20g fat
+Bulk|Oats with Milk & Peanut Butter|Approx: 500 kcal, 20g protein, 55g carbs, 18g fat
+Bulk|Chana Masala with Rice|Approx: 650 kcal, 22g protein, 90g carbs, 12g fat
+Bulk|Vegetable Khichdi with Ghee|Approx: 550 kcal, 18g protein, 75g carbs, 15g fat
+
+Cut|Moong Dal Salad|Approx: 250 kcal, 15g protein, 35g carbs, 5g fat
+Cut|Vegetable Soup with Brown Bread|Approx: 200 kcal, 10g protein, 30g carbs, 4g fat
+Cut|Sprout Salad|Approx: 220 kcal, 16g protein, 28g carbs, 3g fat
+Cut|Ragi Dosa with Chutney|Approx: 280 kcal, 12g protein, 40g carbs, 6g fat
+
+Maintain|Dal Chawal with Salad|Approx: 400 kcal, 18g protein, 60g carbs, 8g fat
+Maintain|Veg Upma|Approx: 350 kcal, 12g protein, 55g carbs, 6g fat
+Maintain|Palak Dal with Roti|Approx: 420 kcal, 20g protein, 55g carbs, 10g fat
+Maintain|Curd Rice with Pickle|Approx: 380 kcal, 14g protein, 50g carbs, 8g fat
